@@ -94,7 +94,7 @@ build-html:
 	make \
 	  build-html-md-$(HTML_GENERATOR); \
 	make \
-	  build--html-rst-$(HTML_GENERATOR)
+	  build-html-rst-$(HTML_GENERATOR)
 
 build-html-md-docutils:
 
